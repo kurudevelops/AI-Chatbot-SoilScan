@@ -8,6 +8,7 @@ from pathlib import Path
 from model import AgriBotNN
 from nltk_utils import bag_of_words, tokenize
 
+# py -m streamlit run src/app.py
 # --- Pathing ---
 BASE_DIR = Path(__file__).resolve().parent
 DATA_DIR = BASE_DIR / "data"

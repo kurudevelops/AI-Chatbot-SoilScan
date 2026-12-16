@@ -8,3 +8,6 @@ timestamp,text,top_guess,confidence
 ,anya mabalin ko nga usaren nu awan ti bone meal,,
 ,what is soil,,
 2026-12-15T17:09:33+00:00,what does a score of 2 mean,npk_levels,0.268
+2026-12-16T13:14:45+00:00,how do we make the phosphorus high,fertilizer_guidance,0.317
+2026-12-16T13:15:00+00:00,how to make it higher,fertilizer_guidance,0.398
+2026-12-16T13:15:25+00:00,why is my soil yellow,describe_soil,0.393

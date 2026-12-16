@@ -1,102 +1,43 @@
-import json
-import torch
-import torch.nn as nn
-import numpy as np
-from torch.utils.data import Dataset, DataLoader
-from sklearn.model_selection import train_test_split
-from nltk_utils import tokenize, stem, bag_of_words
-from model import AgriBotNN
+"""Train AgriBot and save src/data/agribot_model.joblib.
 
-# Seed for reproducibility
-torch.manual_seed(42)
-np.random.seed(42)
+    py src/train.py                # with lexicon augmentation (default)
+    py src/train.py --no-augment
 
-with open('src/data/intents.json', 'r', encoding='utf-8') as f:
-    intents = json.load(f)
+Retrain whenever intents.json or soil_lexicon.csv changes. app.py and gui.py call train()
+automatically if the model file is missing.
+"""
+import argparse
 
-all_words = []
-tags = []
-xy = []
+import joblib
+from sklearn.model_selection import StratifiedKFold, cross_val_score
 
-for intent in intents['intents']:
-    tag = intent['tag']
-    tags.append(tag)
-    for pattern in intent['patterns']:
-        w = tokenize(pattern)
-        all_words.extend(w)
-        xy.append((w, tag))
+from engine import INTENTS_JSON, MODEL_PATH
+from lexicon import Lexicon
+from model import augment, build_pipeline, load_corpus
 
-ignore_words = ['?', '!', '.', ',']
-all_words = sorted(set([stem(w) for w in all_words if w not in ignore_words]))
-tags = sorted(set(tags))
 
-X_all = []
-y_all = []
-for (pattern_sentence, tag) in xy:
-    bag = bag_of_words(pattern_sentence, all_words)
-    X_all.append(bag)
-    y_all.append(tags.index(tag))
+def train(use_augmentation=True):
+    lex = Lexicon()
+    samples = load_corpus(INTENTS_JSON)
+    print(f"{len(samples)} annotated patterns, {len({t for _, t in samples})} intents")
 
-# 80/20 Train-Validation Split to prevent overfitting
-X_train, X_val, y_train, y_val = train_test_split(X_all, y_all, test_size=0.2, random_state=42)
+    # Cross-validate on the original (non-augmented) patterns only.
+    X = [lex.normalize(t) for t, _ in samples]
+    y = [tag for _, tag in samples]
+    cv = cross_val_score(build_pipeline(), X, y, cv=StratifiedKFold(5, shuffle=True, random_state=42),
+                         scoring="f1_macro")
+    print(f"5-fold CV macro-F1 (no augmentation): {cv.mean():.3f} ± {cv.std():.3f}")
 
-X_train = torch.tensor(np.array(X_train), dtype=torch.float32)
-y_train = torch.tensor(np.array(y_train), dtype=torch.long)
-X_val = torch.tensor(np.array(X_val), dtype=torch.float32)
-y_val = torch.tensor(np.array(y_val), dtype=torch.long)
+    if use_augmentation:
+        samples = augment(samples, lex)
+        print(f"{len(samples)} patterns after lexicon augmentation")
 
-class ChatDataset(Dataset):
-    def __init__(self, x_data, y_data):
-        self.n_samples = len(x_data)
-        self.x_data = x_data
-        self.y_data = y_data
-    def __getitem__(self, index): return self.x_data[index], self.y_data[index]
-    def __len__(self): return self.n_samples
+    pipe = build_pipeline().fit([lex.normalize(t) for t, _ in samples], [tag for _, tag in samples])
+    joblib.dump(pipe, MODEL_PATH)
+    print(f"Saved {MODEL_PATH}")
 
-train_dataset = ChatDataset(X_train, y_train)
-train_loader = DataLoader(dataset=train_dataset, batch_size=8, shuffle=True)
 
-# Hyperparameters
-input_size = len(all_words)
-hidden_size = 64 # Increased hidden size
-output_size = len(tags)
-learning_rate = 0.001
-num_epochs = 500
-
-device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
-model = AgriBotNN(input_size, hidden_size, output_size).to(device)
-
-criterion = nn.CrossEntropyLoss()
-optimizer = torch.optim.Adam(model.parameters(), lr=learning_rate)
-
-print("Training AgriBot...")
-for epoch in range(num_epochs):
-    model.train()
-    for words, labels in train_loader:
-        words, labels = words.to(device), labels.to(device)
-        outputs = model(words)
-        loss = criterion(outputs, labels)
-        optimizer.zero_grad()
-        loss.backward()
-        optimizer.step()
-
-# Validation Evaluation
-model.eval()
-with torch.no_grad():
-    val_outputs = model(X_val.to(device))
-    _, predicted = torch.max(val_outputs, dim=1)
-    correct = (predicted == y_val.to(device)).sum().item()
-    val_acc = correct / len(y_val)
-    print(f"Final Validation Accuracy: {val_acc*100:.2f}%")
-
-data = {
-    "model_state": model.state_dict(),
-    "input_size": input_size,
-    "hidden_size": hidden_size,
-    "output_size": output_size,
-    "all_words": all_words,
-    "tags": tags
-}
-
-torch.save(data, "src/data/agribot_data.pth")
-print("Model saved to src/data/agribot_data.pth")
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--no-augment", action="store_true")
+    train(use_augmentation=not ap.parse_args().no_augment)

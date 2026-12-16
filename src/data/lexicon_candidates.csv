@@ -1,0 +1,105 @@
+word,frequency,example
+sawen,9,Ania ti kayat a sawen ti nangisit a daga?
+kayat,8,Ania ti kayat a sawen ti nangisit a daga?
+resulta,7,Agpayso kadi ti resulta?
+nasayaat,7,Nasayaat kadi ti accuracy ti phosphorus?
+masapul,5,Masapul kadi a namaga ti daga sakbay ti scan?
+ang,5,Ano ang magandang abono
+mano,4,Mano ti accuracy na
+ilawlawag,4,Ilawlawag ti NPK
+level,4,Ania ti nangato a level?
+accuracy,3,Mano ti accuracy na
+adu,3,Adu kadi ti organic matter ti nangisit a daga?
+ano,3,Ano ang magandang abono
+basaen,3,Kasano a basaen ti level?
+resultak,3,Ania ti kayat a sawen ti resultak?
+aldaw,2,Naimbag nga aldaw
+saludsodko,2,Adda saludsodko
+maipapan,2,"Apo, adda saludsodko maipapan iti daga"
+agpayso,2,Agpayso kadi ti resulta?
+husto,2,Husto kadi ti resulta ti scan?
+scan,2,Husto kadi ti resulta ti scan?
+para,2,Ania ti nasayaat a lawag para iti ladawan?
+napateg,2,Apay a napateg ti potassium?
+ipakita,2,Ania ti ipakita ti nangisit a daga?
+aramidek,2,"Nababa ti phosphorus ti dagak, ania ti aramidek?"
+ammuen,2,Kasano nga ammuen no nababa ti sustansia?
+lab,2,Mabalin kadi nga isukat daytoy iti lab?
+kita,2,Ania a kita ti dagak?
+kitaem,2,Kitaem man ti dagak
+dita,1,Adda ka dita
+agdamag,1,Agdamag ak man
+apo,1,"Apo, adda saludsodko maipapan iti daga"
+mamatian,1,Mamatian kadi daytoy AI?
+madi,1,Madi met daytoy
+porsiento,1,Mano a porsiento ti accuracy ti AI?
+mamati,1,Mamati kadi ak iti resulta?
+kinahusto,1,Kasano ti kinahusto ti AI?
+panangala,1,Kasano ti panangala ti ladawan ti daga?
+nasaysayaat,1,Nasaysayaat kadi ti papel wenno container?
+container,1,Nasaysayaat kadi ti papel wenno container?
+kailangan,1,Kailangan ba sa papel
+sakbay,1,Masapul kadi a namaga ti daga sakbay ti scan?
+i-scan,1,Mabalin kadi nga i-scan ti nabasa a daga?
+flash,1,Mabalin kadi ti flash ti camera?
+camera,1,Mabalin kadi ti flash ti camera?
+sadino,1,Sadino ti pangikabilak ti daga?
+pangikabilak,1,Sadino ti pangikabilak ti daga?
+pakausaran,1,Ania ti pakausaran ti nitrogen
+tallo,1,Ania dagiti tallo a sustansia ti daga?
+maaramidan,1,Ania ti maaramidan ti phosphorus iti mula?
+ditoy,1,"Nangisit ti daga ditoy, ania ti kayatna a sawen?"
+kayatna,1,"Nangisit ti daga ditoy, ania ti kayatna a sawen?"
+organic,1,Adu kadi ti organic matter ti nangisit a daga?
+matter,1,Adu kadi ti organic matter ti nangisit a daga?
+nangisit-ngisit,1,Nangisit-ngisit ti daga mi
+gapuna,1,Ania ti gapuna no apay a nalabaga ti daga?
+uma,1,Nalabaga ti daga iti uma
+iron,1,Adu kadi ti iron ti nalabaga a daga?
+magandang,1,Ano ang magandang abono
+maibunobon,1,Ania ti nasayaat a maibunobon
+panangpangato,1,Kasano ti panangpangato ti phosphorus?
+organiko,1,Ania ti organiko nga abono?
+mapasayaat,1,Kasano a mapasayaat ti daga?
+aggana,1,Kasano nga aggana ti AI?
+stack,1,Ania daytoy stack model?
+model,1,Ania daytoy stack model?
+mapasamak,1,Ania ti mapasamak kalpasan ti panag-upload?
+kalpasan,1,Ania ti mapasamak kalpasan ti panag-upload?
+panag-upload,1,Ania ti mapasamak kalpasan ti panag-upload?
+teknolohia,1,Ania ti teknolohia nga usaren ti app?
+app,1,Ania ti teknolohia nga usaren ti app?
+panagadal,1,Kasano ti panagadal ti AI?
+epekto,1,Adda kadi epekto ti maris iti nitrogen?
+bassit,1,"Nalawag a daga, bassit kadi ti sustansia?"
+pagbasaran,1,Ti maris kadi ti pagbasaran ti NPK?
+relasion,1,Ania ti relasion ti maris ken sustansia?
+isukat,1,Mabalin kadi nga isukat daytoy iti lab?
+diak,1,Diak maawatan ti resulta
+maawatan,1,Diak maawatan ti resulta
+kanayon,1,Kanayon kadi a husto ti AI?
+kaano,1,Kaano ti masapul a mapan iti lab?
+mapan,1,Kaano ti masapul a mapan iti lab?
+agandar,1,Agandar kadi iti nalaka a cellphone?
+nalaka,1,Agandar kadi iti nalaka a cellphone?
+cellphone,1,Agandar kadi iti nalaka a cellphone?
+kabaelan,1,Ania dagiti saan a kabaelan ti AI?
+dakes,1,Mabalin kadi a dakes ti resulta no nasipnget?
+nasipnget,1,Mabalin kadi a dakes ti resulta no nasipnget?
+ammo,1,Ammo kadi ti AI ti pH ti daga?
+agribot,1,"Agyamanak, AgriBot"
+dios,1,Dios ti agngina
+agngina,1,Dios ti agngina
+sige,1,"Sige, agyamanak"
+kenka,1,Naimbag nga aldaw kenka
+ibig,1,Ano ibig sabihin ng result ko?
+sabihin,1,Ano ibig sabihin ng result ko?
+result,1,Ano ibig sabihin ng result ko?
+maganda,1,Maganda ba ang lupa ko?
+basaem,1,Basaem man ti resultak
+iladawan,1,Iladawan ti dagak
+ilarawan,1,Ilarawan ang lupa ko
+tingnan,1,Tingnan mo ang lupa ko
+kinangisit,1,Kasano ti kinangisit ti dagak?
+bone,1,anya mabalin ko nga usaren nu awan ti bone meal
+meal,1,anya mabalin ko nga usaren nu awan ti bone meal

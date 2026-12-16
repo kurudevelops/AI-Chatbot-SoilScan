@@ -1,0 +1,42 @@
+{
+  "name": {
+    "en": "Your soil looks **{name}**.",
+    "il": "Ti dagam ket kasla **{name}**."
+  },
+  "dark": {
+    "en": "It is darker than {pct}% of the {n} soil photos in our dataset. Dark soil usually has more organic matter, which feeds plants and holds water.",
+    "il": "Nangisit-ngisit daytoy ngem ti {pct}% kadagiti {n} a ladawan ti daga iti dataset-mi. Ti nangisit a daga ket kadawyan nga adu ti organic matter, a naimbag iti panagmula ken mangtengngel iti danum."
+  },
+  "medium": {
+    "en": "Its darkness is about average for the {n} soil photos in our dataset.",
+    "il": "Ti kinangisitna ket kas iti kadawyan iti dataset-mi."
+  },
+  "light": {
+    "en": "It is lighter than {pct}% of the {n} soil photos in our dataset. Light soil often has less organic matter; adding compost helps.",
+    "il": "Nalawlawag daytoy ngem ti {pct}% kadagiti {n} a ladawan ti daga iti dataset-mi. Mabalin a bassit ti organic matter na; makatulong ti compost."
+  },
+  "reddish": {
+    "en": "Its colour leans red, which usually comes from iron oxides; such soil is often well drained but older and less fertile.",
+    "il": "Lumabaga ti marisna, a kadawyan a gapu iti iron oxide; mabalin a naedad ken nakurang ti sustansiana."
+  },
+  "yellowish": {
+    "en": "Its colour leans yellow, which usually comes from hydrated iron oxides, common in soil that stays moist longer.",
+    "il": "Dumuyaw ti marisna, a kadawyan a gapu iti iron oxide iti daga a nabayag a nabasa."
+  },
+  "greyish": {
+    "en": "It looks greyish (low colour intensity). Grey soil can mean water stays in it too long, so check the drainage.",
+    "il": "Kasla dumapo ti marisna. Mabalin a saan a nasayaat ti panagayus ti danum iti daga; kitaen ti drainage."
+  },
+  "photo_note": {
+    "en": "Photo note: {qc}. Retake the photo for a more reliable result.",
+    "il": "Panglaglagip iti ladawan: {qc}. Ulitem ti ladawan tapno ad-adda a mapagtalkan ti resulta."
+  },
+  "caveat": {
+    "en": "Wet soil looks darker, so scan dry soil for a fair comparison. A photo cannot tell sand from clay; a jar test or lab test can.",
+    "il": "Nangisit-ngisit ti nabasa a daga, isu nga i-scan ti namaga a daga. Saan a maammuan iti ladawan no darat wenno clay; mabalin ti jar test wenno lab test."
+  },
+  "no_profile": {
+    "en": "This scan has no colour data yet (it was made with an older app version). Scan the soil again to get a description.",
+    "il": "Awan ti data ti maris daytoy a scan. Ulitem ti panag-scan tapno mailadawan ti dagam."
+  }
+}

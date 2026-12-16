@@ -1,45 +1,18 @@
 import tkinter as tk
 from tkinter import font
-import json
-import random
-import torch
-from model import AgriBotNN
-from nltk_utils import bag_of_words, tokenize
 
-device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
+from engine import MODEL_PATH, ChatEngine
 
-with open('src/data/intents.json', 'r', encoding='utf-8') as f:
-    intents = json.load(f)
-
-FILE = "src/data/agribot_data.pth"
-data = torch.load(FILE, map_location=device, weights_only=True)
-
-model = AgriBotNN(data["input_size"], data["hidden_size"], data["output_size"]).to(device)
-model.load_state_dict(data["model_state"])
-model.eval()
+if not MODEL_PATH.exists():  # first run: train the chatbot (a few seconds)
+    from train import train
+    train()
+engine = ChatEngine()
 
 bot_name = "AgriBot-CAR"
 
 def get_response(msg):
-    sentence = tokenize(msg)
-    X = bag_of_words(sentence, data['all_words'])
-    X = torch.tensor(X.reshape(1, X.shape[0]), dtype=torch.float32).to(device)
-
-    output = model(X)
-    _, predicted = torch.max(output, dim=1)
-    tag = data['tags'][predicted.item()]
-
-    probs = torch.softmax(output, dim=1)
-    prob = probs[0][predicted.item()]
-
-    if prob.item() > 0.75:
-        for intent in intents['intents']:
-            if tag == intent["tag"]:
-                if 'responses_en' in intent:
-                    return random.choice(intent['responses_en'])
-                else:
-                    return random.choice(intent['responses'])
-    return "Awan ti naan-anay a pannakaawatko iti dinamagmo. (I cannot understand clearly, could you rephrase?)"
+    # Same engine as the web app (no soil photo here, so scan questions ask for a scan first).
+    return engine.reply(msg)["reply"].replace("**", "")
 
 class ChatApplication:
     def __init__(self):

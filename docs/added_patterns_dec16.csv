@@ -1,0 +1,164 @@
+intent,lang,text
+greeting,en,Good afternoon
+greeting,en,Good day
+greeting,en,"Hi, I have a question about my soil"
+greeting,il,Naimbag nga aldaw
+greeting,il,Kablaaw
+greeting,il,Adda saludsodko
+greeting,il,"Apo, adda saludsodko maipapan iti daga"
+ai_accuracy,en,How reliable is the NPK reading?
+ai_accuracy,en,Accuracy of the nitrogen model
+ai_accuracy,en,Are the results trustworthy?
+ai_accuracy,en,How many times does it get it right?
+ai_accuracy,en,Is the potassium prediction accurate?
+ai_accuracy,en,What is the model's F1 score?
+ai_accuracy,il,Agpayso kadi ti resulta ti nitrogen?
+ai_accuracy,il,Mano a porsiento ti accuracy ti AI?
+ai_accuracy,il,Mamati kadi ak iti resulta?
+ai_accuracy,il,Husto kadi ti resulta ti scan?
+ai_accuracy,il,Kasano ti kinahusto ti AI?
+ai_accuracy,il,Nasayaat kadi ti accuracy ti phosphorus?
+scanning_method,en,What background should I put the soil on?
+scanning_method,en,Is indoor lighting okay for the photo?
+scanning_method,en,Should the soil be dry before scanning?
+scanning_method,en,How much soil do I need for a scan?
+scanning_method,en,Can I scan wet soil?
+scanning_method,en,Should I use the flash?
+scanning_method,il,Masapul kadi a namaga ti daga sakbay ti scan?
+scanning_method,il,Mabalin kadi nga i-scan ti nabasa a daga?
+scanning_method,il,Ania ti nasayaat a lawag para iti ladawan?
+scanning_method,il,Mano a daga ti masapul?
+scanning_method,il,Mabalin kadi ti flash ti camera?
+scanning_method,il,Sadino ti pangikabilak ti daga?
+explain_npk,en,What does nitrogen do?
+explain_npk,en,Why is potassium important?
+explain_npk,en,What is phosphorus used for in plants?
+explain_npk,en,Tell me about NPK
+explain_npk,en,What are the three main nutrients?
+explain_npk,en,Explain potassium
+explain_npk,il,Ania ti nitrogen?
+explain_npk,il,Ania ti phosphorus?
+explain_npk,il,Apay a napateg ti potassium?
+explain_npk,il,Ilawlawag ti NPK
+explain_npk,il,Ania dagiti tallo a sustansia ti daga?
+explain_npk,il,Ania ti maaramidan ti phosphorus iti mula?
+soil_color_dark,en,Is dark brown soil good?
+soil_color_dark,en,What does very dark soil tell me?
+soil_color_dark,en,"Our garden soil is black, is that okay?"
+soil_color_dark,en,Does black soil have organic matter?
+soil_color_dark,en,Why does my soil look dark?
+soil_color_dark,en,Dark soil meaning
+soil_color_dark,il,Nasayaat kadi ti nangisit a daga?
+soil_color_dark,il,Ania ti ipakita ti nangisit a daga?
+soil_color_dark,il,"Nangisit ti daga ditoy, ania ti kayatna a sawen?"
+soil_color_dark,il,Adu kadi ti organic matter ti nangisit a daga?
+soil_color_dark,il,Nangisit-ngisit ti daga mi
+soil_color_dark,il,Nangisit ti maris ti dagak
+soil_color_red,en,Why is my soil reddish?
+soil_color_red,en,Red clay soil
+soil_color_red,en,What causes red soil?
+soil_color_red,en,Is reddish soil fertile?
+soil_color_red,en,My field has red dirt
+soil_color_red,en,Red soil meaning
+soil_color_red,en,Rust colored soil
+soil_color_red,il,Ania ti kayat a sawen ti nalabaga a daga?
+soil_color_red,il,Ania ti gapuna no apay a nalabaga ti daga?
+soil_color_red,il,Nalabaga ti daga iti uma
+soil_color_red,il,Mabalin kadi nga agmula iti nalabaga a daga?
+soil_color_red,il,Lumabaga ti maris ti dagak
+soil_color_red,il,Ania ti masapul ti nalabaga a daga?
+soil_color_red,il,Adu kadi ti iron ti nalabaga a daga?
+fertilizer_guidance,en,How do I raise phosphorus in my soil?
+fertilizer_guidance,en,Best organic fertilizer
+fertilizer_guidance,en,How much fertilizer should I put?
+fertilizer_guidance,en,Can I use compost instead of urea?
+fertilizer_guidance,en,What should I add if phosphorus is low?
+fertilizer_guidance,en,"My nitrogen is low, what now?"
+fertilizer_guidance,en,How do I improve poor soil?
+fertilizer_guidance,il,Kasano ti panangpangato ti phosphorus?
+fertilizer_guidance,il,Ania ti abono para iti nababa a nitrogen?
+fertilizer_guidance,il,Mano nga abono ti usarek?
+fertilizer_guidance,il,Nasayaat kadi ti compost?
+fertilizer_guidance,il,Ania ti organiko nga abono?
+fertilizer_guidance,il,"Nababa ti phosphorus ti dagak, ania ti aramidek?"
+fertilizer_guidance,il,Kasano a mapasayaat ti daga?
+npk_levels,en,What does Low mean on my result?
+npk_levels,en,Is level 1 enough?
+npk_levels,en,What counts as high?
+npk_levels,en,What do the numbers 0 to 2 stand for?
+npk_levels,en,How do you decide a nutrient is low?
+npk_levels,en,What scale do you use for nutrients?
+npk_levels,en,Explain the Low Medium High levels
+npk_levels,en,Is Medium okay for my plants?
+npk_levels,il,Ania ti kayat a sawen ti Low?
+npk_levels,il,Umanay kadi ti Medium?
+npk_levels,il,Ania ti kayat a sawen ti 2?
+npk_levels,il,Kasano nga ammuen no nababa ti sustansia?
+npk_levels,il,Ania ti nangato a level?
+npk_levels,il,Ilawlawag dagiti level ti NPK
+npk_levels,il,"Ania ti kayat a sawen ti nababa, umanay ken nangato?"
+npk_levels,il,Kasano a basaen ti level?
+ai_process,en,What happens after I upload a photo?
+ai_process,en,How does it read the soil color?
+ai_process,en,Do you use more than one model?
+ai_process,en,Is it machine learning?
+ai_process,il,Ania ti mapasamak kalpasan ti panag-upload?
+ai_process,il,Kasano a basaen ti AI ti maris?
+ai_process,il,Ania ti teknolohia nga usaren ti app?
+ai_process,il,Kasano ti panagadal ti AI?
+color_correlation,en,Does soil color affect potassium?
+color_correlation,en,Why does color matter for NPK?
+color_correlation,en,Lighter soil and nutrients
+color_correlation,en,What does lightness have to do with nutrients?
+color_correlation,en,How is darkness related to nitrogen?
+color_correlation,en,Correlation between L* and NPK
+color_correlation,en,Do darker soils have more potassium?
+color_correlation,en,Is soil color a sign of fertility?
+color_correlation,il,Apay a napateg ti maris ti daga?
+color_correlation,il,Adda kadi epekto ti maris iti nitrogen?
+color_correlation,il,"Nalawag a daga, bassit kadi ti sustansia?"
+color_correlation,il,Ania ti ipakita ti maris maipapan iti NPK?
+color_correlation,il,Ti maris kadi ti pagbasaran ti NPK?
+color_correlation,il,Ania ti relasion ti maris ken sustansia?
+color_correlation,il,Apay a mabalin a basaen ti NPK iti maris?
+color_correlation,il,Ti nalawag a daga kadi ket nababa ti potassium?
+ai_limitations,en,What are the limits of the app?
+ai_limitations,en,When should I go to a soil lab?
+ai_limitations,en,Does it work with a cheap phone?
+ai_limitations,en,Can bad lighting ruin the result?
+ai_limitations,en,What can't the AI do?
+ai_limitations,en,Should I trust it over a lab test?
+ai_limitations,en,Does it check soil pH?
+ai_limitations,il,Kanayon kadi a husto ti AI?
+ai_limitations,il,Kaano ti masapul a mapan iti lab?
+ai_limitations,il,Agandar kadi iti nalaka a cellphone?
+ai_limitations,il,Ania dagiti saan a kabaelan ti AI?
+ai_limitations,il,Mabalin kadi a dakes ti resulta no nasipnget?
+ai_limitations,il,Ammo kadi ti AI ti pH ti daga?
+goodbye,en,"That's all, thanks"
+goodbye,en,Okay bye
+goodbye,en,I'm done for today
+goodbye,en,"Thanks, AgriBot"
+goodbye,il,"Agyamanak, AgriBot"
+goodbye,il,Dios ti agngina
+goodbye,il,Inton manen
+goodbye,il,"Sige, agyamanak"
+goodbye,il,Naimbag nga aldaw kenka
+my_scan_result,en,What do my NPK levels mean?
+my_scan_result,en,Read my result for me
+my_scan_result,en,Help me understand my soil report
+my_scan_result,en,Is my scan good or bad?
+my_scan_result,en,Summarize my scan
+my_scan_result,il,Ania ti kayat a sawen dagiti level ti dagak?
+my_scan_result,il,Basaem man ti resultak
+my_scan_result,il,Nasayaat kadi ti NPK ti dagak?
+my_scan_result,il,Ania ti aramidek iti resultak?
+my_scan_result,il,Tulongannak a maawatan ti resultak
+describe_soil,en,What color is the soil in my picture?
+describe_soil,en,Give me a description of my soil
+describe_soil,en,How dark is my soil?
+describe_soil,en,What does the scan say about my soil's color?
+describe_soil,il,Kasano ti kinangisit ti dagak?
+describe_soil,il,Ilawlawag ti maris ti dagak
+describe_soil,il,Ania ti kita ti daga iti ladawan?
+describe_soil,il,Kitaem ti daga iti ladawan

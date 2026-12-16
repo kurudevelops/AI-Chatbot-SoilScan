@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+# generated
+src/data/agribot_model.joblib
+src/data/to_label.csv
+# DOST soil image module: not for public release. Keep a local copy in src/soil_model/.
+src/soil_model/

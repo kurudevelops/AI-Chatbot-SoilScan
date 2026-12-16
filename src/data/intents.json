@@ -1,9 +1,28 @@
 {
+  "_readme": "Training corpus for AgriBot. Each pattern is one annotated utterance (intent label). Strings marked in REVIEW.md need native-speaker checking.",
   "intents": [
     {
       "tag": "greeting",
       "patterns": [
-        "Naimbag a bigat", "Hello", "Hi", "Kumusta", "Naimbag a malem", "Good morning", "Hey bot", "Uy", "Hello po", "Adda ka dita", "Agdamag ak man", "Can I ask a question"
+        "Naimbag a bigat",
+        "Hello",
+        "Hi",
+        "Kumusta",
+        "Naimbag a malem",
+        "Good morning",
+        "Hey bot",
+        "Uy",
+        "Hello po",
+        "Adda ka dita",
+        "Agdamag ak man",
+        "Can I ask a question",
+        "Good afternoon",
+        "Good day",
+        "Hi, I have a question about my soil",
+        "Naimbag nga aldaw",
+        "Kablaaw",
+        "Adda saludsodko",
+        "Apo, adda saludsodko maipapan iti daga"
       ],
       "responses_en": [
         "Hello! I am AgriBot-CAR. Ask me anything about soil types, NPK fertilizers, or our AI analysis.",
@@ -17,31 +36,63 @@
     {
       "tag": "ai_accuracy",
       "patterns": [
-        "How accurate is the AI?", "Is the soil scan accurate?", "Mamatian kadi daytoy AI?", "Agpayso kadi ti resulta?", "Accuracy rate", "Can I trust the prediction?", "Madi met daytoy", "Mano ti accuracy na", "Is this correct?", "How good is the model"
+        "How accurate is the AI?",
+        "Is the soil scan accurate?",
+        "Mamatian kadi daytoy AI?",
+        "Agpayso kadi ti resulta?",
+        "Accuracy rate",
+        "Can I trust the prediction?",
+        "Madi met daytoy",
+        "Mano ti accuracy na",
+        "Is this correct?",
+        "How good is the model",
+        "How reliable is the NPK reading?",
+        "Accuracy of the nitrogen model",
+        "Are the results trustworthy?",
+        "How many times does it get it right?",
+        "Is the potassium prediction accurate?",
+        "What is the model's F1 score?",
+        "Agpayso kadi ti resulta ti nitrogen?",
+        "Mano a porsiento ti accuracy ti AI?",
+        "Mamati kadi ak iti resulta?",
+        "Husto kadi ti resulta ti scan?",
+        "Kasano ti kinahusto ti AI?",
+        "Nasayaat kadi ti accuracy ti phosphorus?"
       ],
       "responses_en": [
-        "Based on our 3-Model Stack thesis (SVM, XGBoost, Net-88), the AI is highly accurate on held-out photos: 85.48% Accuracy (77.10% Macro-F1) for Nitrogen, 78.42% (78.36% F1) for Phosphorus, and 84.37% (83.78% F1) for Potassium. However, this complements—not replaces—a lab test."
+        "Based on our 3-model stack (SVM, XGBoost, Net-88), tested on held-out photos covering 26 of the 27 NPK combinations: 82.00% accuracy (79.91% Macro-F1) for Nitrogen, 68.07% (68.13% F1) for Phosphorus, and 81.45% (81.26% F1) for Potassium. Phosphorus is the hardest to read from a photo. This complements—not replaces—a lab test.",
+        "Based on our Meta-LR Stack evaluation: 82.00% Accuracy (79.91% Macro-F1) for Nitrogen, 68.07% (68.13% Macro-F1) for Phosphorus, and 81.45% (81.26% Macro-F1) for Potassium."
       ],
       "responses_il": [
-        "Maibatay iti 3-model stack a panagadalmi (SVM, XGBoost, ken Net-88), nasayaat a ti panagpataud ti AI kadagiti naimbag a ladawan: 85.48% a kinatama para iti Nitrogen, 78.42% para iti Phosphorus, ken 84.37% para iti Potassium. Gapuna, daytoy ket supplemental laeng, saan a mangsukisok iti lab test."
-      ]
-    },
-    {
-      "tag": "ai_stack_model",
-      "patterns": [
-        "What is the 3-model stack?", "How does the AI work?", "Kasano nga aggana ti AI?", "Ania daytoy stack model?", "What algorithm do you use?", "Who built this?", "What dataset was used?", "Explain the machine learning", "How do you predict NPK"
-      ],
-      "responses_en": [
-        "This tool was built using a 3-Model Stack trained on the SoilScan dataset. It combines SVM (Color), XGBoost (Color+Texture), and a Hybrid CNN (Net-88) for advanced image recognition. They vote together to predict NPK levels."
-      ],
-      "responses_il": [
-        "Daytoy a tool ket naidaras iti 3-model stack a na-training iti SoilScan dataset. Agsardeng iti SVM para iti maris, XGBoost para iti maris ken texture, ken Hybrid CNN (Net-88) para iti naadvanced a panag-recognize iti ladawan. Agpagtinnulong dagitoy tapno mairaman ti panag-predict iti lebel ti NPK."
+        "Maibatay iti 3-model stack a panagadalmi (SVM, XGBoost, ken Net-88), nasayaat a ti panagpataud ti AI kadagiti naimbag a ladawan: 82.00% a kinatama para iti Nitrogen, 68.07% para iti Phosphorus, ken 81.45% para iti Potassium. Gapuna, daytoy ket supplemental laeng, saan a mangsukisok iti lab test.",
+        "Maibatay iti panag-evaluate ti Meta-LR Stack, nasayaat a ti resulta ti AI: 82.00% a kinatama (79.91% Macro-F1) para iti Nitrogen, 68.07% (68.13% Macro-F1) para iti Phosphorus, ken 81.45% (81.26% Macro-F1) para iti Potassium."
       ]
     },
     {
       "tag": "scanning_method",
       "patterns": [
-        "Should I scan on paper or in a container?", "How to take a picture of the soil?", "Kasano ti panangala ti ladawan ti daga?", "Nasaysayaat kadi ti papel wenno container?", "Lighting tips", "Shadows on the soil", "Paano mag picture", "Kailangan ba sa papel", "Can I hold the soil", "Picture guidelines"
+        "Should I scan on paper or in a container?",
+        "How to take a picture of the soil?",
+        "Kasano ti panangala ti ladawan ti daga?",
+        "Nasaysayaat kadi ti papel wenno container?",
+        "Lighting tips",
+        "Shadows on the soil",
+        "Paano mag picture",
+        "Kailangan ba sa papel",
+        "Can I hold the soil",
+        "Picture guidelines",
+        "What background should I put the soil on?",
+        "Is indoor lighting okay for the photo?",
+        "Should the soil be dry before scanning?",
+        "How much soil do I need for a scan?",
+        "Can I scan wet soil?",
+        "Should I use the flash?",
+        "Masapul kadi a namaga ti daga sakbay ti scan?",
+        "Mabalin kadi nga i-scan ti nabasa a daga?",
+        "Ania ti nasayaat a lawag para iti ladawan?",
+        "Mano a daga ti masapul?",
+        "Mabalin kadi ti flash ti camera?",
+        "Sadino ti pangikabilak ti daga?"
       ],
       "responses_en": [
         "For best results, place the soil flat on a white paper under natural light. Our data shows a color shift (Delta E) when scanning inside a container, which lowers accuracy. Avoid heavy shadows!"
@@ -53,7 +104,28 @@
     {
       "tag": "explain_npk",
       "patterns": [
-        "What is NPK?", "What does Nitrogen Phosphorus Potassium mean", "Ania ti NPK", "Explain nitrogen", "Para san ang phosphorus", "What is potassium for", "Apay masapul ti NPK", "NPK meaning", "Ania ti pakausaran ti nitrogen", "Nitrogen sa lupa"
+        "What is NPK?",
+        "What does Nitrogen Phosphorus Potassium mean",
+        "Ania ti NPK",
+        "Explain nitrogen",
+        "Para san ang phosphorus",
+        "What is potassium for",
+        "Apay masapul ti NPK",
+        "NPK meaning",
+        "Ania ti pakausaran ti nitrogen",
+        "Nitrogen sa lupa",
+        "What does nitrogen do?",
+        "Why is potassium important?",
+        "What is phosphorus used for in plants?",
+        "Tell me about NPK",
+        "What are the three main nutrients?",
+        "Explain potassium",
+        "Ania ti nitrogen?",
+        "Ania ti phosphorus?",
+        "Apay a napateg ti potassium?",
+        "Ilawlawag ti NPK",
+        "Ania dagiti tallo a sustansia ti daga?",
+        "Ania ti maaramidan ti phosphorus iti mula?"
       ],
       "responses_en": [
         "NPK stands for Nitrogen (leaf growth), Phosphorus (root and flower development), and Potassium (overall plant health and disease resistance). Finding the right balance is key to a good harvest."
@@ -65,7 +137,28 @@
     {
       "tag": "soil_color_dark",
       "patterns": [
-        "What does dark soil mean?", "Why is my soil black?", "Ania ti kayat a sawen ti nangisit a daga?", "Nangisit ti dagak", "Maitim ang lupa", "Dark colored soil", "Black dirt", "Black soil", "Apay nangisit", "Nangisit nga daga"
+        "What does dark soil mean?",
+        "Why is my soil black?",
+        "Ania ti kayat a sawen ti nangisit a daga?",
+        "Nangisit ti dagak",
+        "Maitim ang lupa",
+        "Dark colored soil",
+        "Black dirt",
+        "Black soil",
+        "Apay nangisit",
+        "Nangisit nga daga",
+        "Is dark brown soil good?",
+        "What does very dark soil tell me?",
+        "Our garden soil is black, is that okay?",
+        "Does black soil have organic matter?",
+        "Why does my soil look dark?",
+        "Dark soil meaning",
+        "Nasayaat kadi ti nangisit a daga?",
+        "Ania ti ipakita ti nangisit a daga?",
+        "Nangisit ti daga ditoy, ania ti kayatna a sawen?",
+        "Adu kadi ti organic matter ti nangisit a daga?",
+        "Nangisit-ngisit ti daga mi",
+        "Nangisit ti maris ti dagak"
       ],
       "responses_en": [
         "Dark or black soil usually indicates a high level of organic carbon and organic matter, which is excellent for planting and retains moisture well."
@@ -77,7 +170,28 @@
     {
       "tag": "soil_color_red",
       "patterns": [
-        "My soil is red", "What does red soil mean?", "Apay a lumabaga ti daga?", "Nalabbasit a daga", "Mapula ang lupa", "Reddish dirt", "Why is it orange or red", "Lumabaga daga ko"
+        "My soil is red",
+        "What does red soil mean?",
+        "Apay a lumabaga ti daga?",
+        "Nalabbasit a daga",
+        "Mapula ang lupa",
+        "Reddish dirt",
+        "Why is it orange or red",
+        "Lumabaga daga ko",
+        "Why is my soil reddish?",
+        "Red clay soil",
+        "What causes red soil?",
+        "Is reddish soil fertile?",
+        "My field has red dirt",
+        "Red soil meaning",
+        "Rust colored soil",
+        "Ania ti kayat a sawen ti nalabaga a daga?",
+        "Ania ti gapuna no apay a nalabaga ti daga?",
+        "Nalabaga ti daga iti uma",
+        "Mabalin kadi nga agmula iti nalabaga a daga?",
+        "Lumabaga ti maris ti dagak",
+        "Ania ti masapul ti nalabaga a daga?",
+        "Adu kadi ti iron ti nalabaga a daga?"
       ],
       "responses_en": [
         "Red soil usually means it is rich in iron oxide but might be older, highly weathered, and less fertile. It often needs organic compost to restore nutrients."
@@ -89,25 +203,36 @@
     {
       "tag": "fertilizer_guidance",
       "patterns": [
-        "What fertilizer should I use", "Ano ang magandang abono", "Ania ti nasayaat a maibunobon", "How to fix low NPK", "Kulang sa nitrogen ano ang gagawin", "Nababa ti NPK ko", "What to add to soil", "Kulang sa pataba", "Compost advice", "Fertilizer tips"
+        "What fertilizer should I use",
+        "Ano ang magandang abono",
+        "Ania ti nasayaat a maibunobon",
+        "How to fix low NPK",
+        "Kulang sa nitrogen ano ang gagawin",
+        "Nababa ti NPK ko",
+        "What to add to soil",
+        "Kulang sa pataba",
+        "Compost advice",
+        "Fertilizer tips",
+        "How do I raise phosphorus in my soil?",
+        "Best organic fertilizer",
+        "How much fertilizer should I put?",
+        "Can I use compost instead of urea?",
+        "What should I add if phosphorus is low?",
+        "My nitrogen is low, what now?",
+        "How do I improve poor soil?",
+        "Kasano ti panangpangato ti phosphorus?",
+        "Ania ti abono para iti nababa a nitrogen?",
+        "Mano nga abono ti usarek?",
+        "Nasayaat kadi ti compost?",
+        "Ania ti organiko nga abono?",
+        "Nababa ti phosphorus ti dagak, ania ti aramidek?",
+        "Kasano a mapasayaat ti daga?"
       ],
       "responses_en": [
         "If Nitrogen is low, apply urea or plant legumes. For low Phosphorus, add bone meal or rock phosphate. For low Potassium, use potash or wood ash. Always check your specific crop requirements in the Cordilleras."
       ],
       "responses_il": [
         "No nababa ti Nitrogen, usaren ti urea wenno agmula iti mga legumes. No nababa ti Phosphorus, ikabil ti bone meal wenno rock phosphate. Para iti Potassium, usaren ti potash wenno wood ash. Kanayon a kitaen ti kasapulan ti tanummo iti Cordillera."
-      ]
-    },
-    {
-      "tag": "limitations_disclaimer",
-      "patterns": [
-        "Can this replace a lab test?", "Is this 100% accurate", "Mabalin kadi nga isukat daytoy iti lab", "Sure ba ito", "Why is the result uncertain", "Diak maawatan ti resulta", "Is the camera scan enough"
-      ],
-      "responses_en": [
-        "Disclaimer: This AI scan provides a fast, accessible estimate based on color and texture. It is NOT a complete replacement for a chemical lab test. Factors like soil moisture and camera quality can affect predictions."
-      ],
-      "responses_il": [
-        "Panglaglagip: Daytoy a panag-scan ti AI ket mangted iti napartak a pagbanagan maibatay iti maris ken texture ti daga. SAAN a pinalawag nga mangsukisok iti chemicallab test. Dagiti factor kas iti kabasa ti daga ken kinatkal ti camera ket mabalin a mang-affected iti resulta."
       ]
     },
     {
@@ -118,7 +243,23 @@
         "Kasano a maammuan no low wenno high?",
         "Ania ti kayat a sawen ti 0, 1, ken 2?",
         "NPK levels explained",
-        "How are the nutrients measured"
+        "How are the nutrients measured",
+        "What does Low mean on my result?",
+        "Is level 1 enough?",
+        "What counts as high?",
+        "What do the numbers 0 to 2 stand for?",
+        "How do you decide a nutrient is low?",
+        "What scale do you use for nutrients?",
+        "Explain the Low Medium High levels",
+        "Is Medium okay for my plants?",
+        "Ania ti kayat a sawen ti Low?",
+        "Umanay kadi ti Medium?",
+        "Ania ti kayat a sawen ti 2?",
+        "Kasano nga ammuen no nababa ti sustansia?",
+        "Ania ti nangato a level?",
+        "Ilawlawag dagiti level ti NPK",
+        "Ania ti kayat a sawen ti nababa, umanay ken nangato?",
+        "Kasano a basaen ti level?"
       ],
       "responses_en": [
         "The AI classifies each nutrient (Nitrogen, Phosphorus, Potassium) on a scale from 0 to 2. '0' means Low (deficient), '1' means Medium (adequate), and '2' means High (surplus)."
@@ -136,13 +277,31 @@
         "Step by step AI process",
         "How does the scan work",
         "Explain the analysis process",
-        "What is the 3-model stack"
+        "What is the 3-model stack",
+        "How does the AI work?",
+        "Kasano nga aggana ti AI?",
+        "Ania daytoy stack model?",
+        "What algorithm do you use?",
+        "Who built this?",
+        "What dataset was used?",
+        "Explain the machine learning",
+        "How do you predict NPK",
+        "What happens after I upload a photo?",
+        "How does it read the soil color?",
+        "Do you use more than one model?",
+        "Is it machine learning?",
+        "Ania ti mapasamak kalpasan ti panag-upload?",
+        "Kasano a basaen ti AI ti maris?",
+        "Ania ti teknolohia nga usaren ti app?",
+        "Kasano ti panagadal ti AI?"
       ],
       "responses_en": [
-        "The system uses a 3-Model Stack. First, an SVM analyzes the soil's color. Second, an XGBoost model checks color and texture. Third, a Hybrid CNN (Net-88) extracts deep visual features. Finally, a Meta-Logistic Regression model combines their votes for the final NPK prediction!"
+        "The system uses a 3-Model Stack. First, an SVM analyzes the soil's color. Second, an XGBoost model checks color and texture. Third, a Hybrid CNN (Net-88) extracts deep visual features. Finally, a Meta-Logistic Regression model combines their votes for the final NPK prediction!",
+        "This tool was built using a 3-Model Stack trained on our soil photo dataset. It combines SVM (Color), XGBoost (Color+Texture), and a Hybrid CNN (Net-88) for advanced image recognition. They vote together to predict NPK levels."
       ],
       "responses_il": [
-        "Ti sistema ket usaren ti 3-model stack. Umuna, ti SVM ket mang-analisar iti maris ti daga. Maikadua, ti XGBoost ket mang-check iti maris ken texture. Maikatlo, ti Hybrid CNN (Net-88) ket mangala iti nauneg a visual features. Panagpatingga, ti Meta-Logistic Regression ket pagtiponen dagiti resulta tapno maawagan ti pinal a prediction ti NPK!"
+        "Ti sistema ket usaren ti 3-model stack. Umuna, ti SVM ket mang-analisar iti maris ti daga. Maikadua, ti XGBoost ket mang-check iti maris ken texture. Maikatlo, ti Hybrid CNN (Net-88) ket mangala iti nauneg a visual features. Panagpatingga, ti Meta-Logistic Regression ket pagtiponen dagiti resulta tapno maawagan ti pinal a prediction ti NPK!",
+        "Daytoy a tool ket naidaras iti 3-model stack a na-training iti dataset ti ladawan ti daga. Agsardeng iti SVM para iti maris, XGBoost para iti maris ken texture, ken Hybrid CNN (Net-88) para iti naadvanced a panag-recognize iti ladawan. Agpagtinnulong dagitoy tapno mairaman ti panag-predict iti lebel ti NPK."
       ]
     },
     {
@@ -153,7 +312,23 @@
         "Apay a nangisit ti daga nga adu ti nitrogen?",
         "Can color accurately predict nutrients?",
         "What does L value mean",
-        "Color and nutrient correlation"
+        "Color and nutrient correlation",
+        "Does soil color affect potassium?",
+        "Why does color matter for NPK?",
+        "Lighter soil and nutrients",
+        "What does lightness have to do with nutrients?",
+        "How is darkness related to nitrogen?",
+        "Correlation between L* and NPK",
+        "Do darker soils have more potassium?",
+        "Is soil color a sign of fertility?",
+        "Apay a napateg ti maris ti daga?",
+        "Adda kadi epekto ti maris iti nitrogen?",
+        "Nalawag a daga, bassit kadi ti sustansia?",
+        "Ania ti ipakita ti maris maipapan iti NPK?",
+        "Ti maris kadi ti pagbasaran ti NPK?",
+        "Ania ti relasion ti maris ken sustansia?",
+        "Apay a mabalin a basaen ti NPK iti maris?",
+        "Ti nalawag a daga kadi ket nababa ti potassium?"
       ],
       "responses_en": [
         "Our data shows that darker soils (lower L* lightness value) often correlate with higher Nitrogen and Potassium. However, color mainly reflects organic matter, moisture, and iron. Color is a good indicator of separability, but it doesn't strictly 'cause' NPK levels."
@@ -170,36 +345,56 @@
         "Mabalin kadi nga isukat daytoy iti lab?",
         "Will it work on my camera?",
         "Why is the result uncertain",
-        "Is the camera scan enough"
+        "Is the camera scan enough",
+        "Is this 100% accurate",
+        "Sure ba ito",
+        "Diak maawatan ti resulta",
+        "What are the limits of the app?",
+        "When should I go to a soil lab?",
+        "Does it work with a cheap phone?",
+        "Can bad lighting ruin the result?",
+        "What can't the AI do?",
+        "Should I trust it over a lab test?",
+        "Does it check soil pH?",
+        "Kanayon kadi a husto ti AI?",
+        "Kaano ti masapul a mapan iti lab?",
+        "Agandar kadi iti nalaka a cellphone?",
+        "Ania dagiti saan a kabaelan ti AI?",
+        "Mabalin kadi a dakes ti resulta no nasipnget?",
+        "Ammo kadi ti AI ti pH ti daga?"
       ],
       "responses_en": [
-        "This AI provides a fast estimate but is NOT a replacement for a chemical lab test. Our 85% accuracy is based on familiar patterns. Performance may drop if you use a completely new smartphone camera or scan a soil pattern the AI hasn't trained on yet."
+        "This AI provides a fast estimate but is NOT a replacement for a chemical lab test. Our 85% accuracy is based on familiar patterns. Performance may drop if you use a completely new smartphone camera or scan a soil pattern the AI hasn't trained on yet.",
+        "Disclaimer: This AI scan provides a fast, accessible estimate based on color and texture. It is NOT a complete replacement for a chemical lab test. Factors like soil moisture and camera quality can affect predictions."
       ],
       "responses_il": [
-        "Daytoy a AI ket mangted iti mabilis a pagbanagan ngem SAAN a mangsukisok iti kemikal a lab test. Ti 85% a kinatama ket maibatay iti familiar a pattern. Mabalin a bumaba ti performance no usaren ti baro a modelo ti smartphone wenno no ag-scan iti daga a saan pay a na-training ti AI."
-      ]
-    },
-    {
-      "tag": "ai_accuracy_detailed",
-      "patterns": [
-        "How accurate is the AI?",
-        "Is the soil scan accurate?",
-        "Mamatian kadi daytoy AI?",
-        "Agpayso kadi ti resulta?",
-        "Accuracy rate",
-        "Mano ti accuracy na"
-      ],
-      "responses_en": [
-        "Based on our Meta-LR Stack evaluation, the AI is highly accurate: 85.48% Accuracy (77.10% Macro-F1) for Nitrogen, 78.42% (78.36% Macro-F1) for Phosphorus, and 84.37% (83.78% Macro-F1) for Potassium."
-      ],
-      "responses_il": [
-        "Maibatay iti panag-evaluate ti Meta-LR Stack, nasayaat a ti resulta ti AI: 85.48% a kinatama (77.10% Macro-F1) para iti Nitrogen, 78.42% (78.36% Macro-F1) para iti Phosphorus, ken 84.37% (83.78% Macro-F1) para iti Potassium."
+        "Daytoy a AI ket mangted iti mabilis a pagbanagan ngem SAAN a mangsukisok iti kemikal a lab test. Ti 85% a kinatama ket maibatay iti familiar a pattern. Mabalin a bumaba ti performance no usaren ti baro a modelo ti smartphone wenno no ag-scan iti daga a saan pay a na-training ti AI.",
+        "Panglaglagip: Daytoy a panag-scan ti AI ket mangted iti napartak a pagbanagan maibatay iti maris ken texture ti daga. SAAN a pinalawag nga mangsukisok iti chemicallab test. Dagiti factor kas iti kabasa ti daga ken kinatkal ti camera ket mabalin a mang-affected iti resulta."
       ]
     },
     {
       "tag": "goodbye",
       "patterns": [
-        "Agyamanak", "Salamat", "Thank you", "Goodbye", "Kasta pa", "Bye", "Thanks bot", "Sige salamat", "Umalis na ako", "Thanks for the help", "Agyamanak unay"
+        "Agyamanak",
+        "Salamat",
+        "Thank you",
+        "Goodbye",
+        "Kasta pa",
+        "Bye",
+        "Thanks bot",
+        "Sige salamat",
+        "Umalis na ako",
+        "Thanks for the help",
+        "Agyamanak unay",
+        "That's all, thanks",
+        "Okay bye",
+        "I'm done for today",
+        "Thanks, AgriBot",
+        "Agyamanak, AgriBot",
+        "Dios ti agngina",
+        "Inton manen",
+        "Sige, agyamanak",
+        "Naimbag nga aldaw kenka"
       ],
       "responses_en": [
         "You're welcome! Wishing you a bountiful harvest. Feel free to return if you have more questions."
@@ -207,6 +402,135 @@
       "responses_il": [
         "Agyamanak met! Sapay koma ta nayon ti panagapitmo. Agsubli laeng no adda pay dagiti maipapan iti daga a pagdudamagmo."
       ]
+    },
+    {
+      "tag": "my_scan_result",
+      "patterns": [
+        "What does my result mean?",
+        "Explain my scan result",
+        "Explain my soil result",
+        "Is my soil good?",
+        "Interpret my NPK result",
+        "What should I do with my result?",
+        "My scan says low nitrogen",
+        "What do I do with my soil now",
+        "Ania ti kayat a sawen ti resultak?",
+        "Ilawlawag ti resulta ti dagak",
+        "Nasayaat kadi ti dagak?",
+        "Ano ibig sabihin ng result ko?",
+        "Maganda ba ang lupa ko?",
+        "What do my NPK levels mean?",
+        "Read my result for me",
+        "Help me understand my soil report",
+        "Is my scan good or bad?",
+        "Summarize my scan",
+        "Ania ti kayat a sawen dagiti level ti dagak?",
+        "Basaem man ti resultak",
+        "Nasayaat kadi ti NPK ti dagak?",
+        "Ania ti aramidek iti resultak?",
+        "Tulongannak a maawatan ti resultak"
+      ],
+      "responses_en": [],
+      "responses_il": [],
+      "_note": "Replies are built from nutrient_advice + the scan the app sends (see engine.py)."
+    },
+    {
+      "tag": "describe_soil",
+      "patterns": [
+        "Describe my soil",
+        "What kind of soil do I have?",
+        "What soil is this?",
+        "Tell me about my soil",
+        "What does my soil look like?",
+        "What color is my soil?",
+        "Check my soil",
+        "Analyze this soil",
+        "Ania a kita ti dagak?",
+        "Ania ti maris ti dagak?",
+        "Kitaem man ti dagak",
+        "Iladawan ti dagak",
+        "Anong klaseng lupa ito?",
+        "Ano ang kulay ng lupa ko?",
+        "Ilarawan ang lupa ko",
+        "Tingnan mo ang lupa ko",
+        "What color is the soil in my picture?",
+        "Give me a description of my soil",
+        "How dark is my soil?",
+        "What does the scan say about my soil's color?",
+        "Kasano ti kinangisit ti dagak?",
+        "Ilawlawag ti maris ti dagak",
+        "Ania ti kita ti daga iti ladawan?",
+        "Kitaem ti daga iti ladawan"
+      ],
+      "responses_en": [],
+      "responses_il": [],
+      "_note": "Reply is built from the scan's soil_profile + soil_description strings (engine.describe_soil)."
     }
-  ]
+  ],
+  "nutrient_advice": {
+    "N": {
+      "L": {
+        "en": "Nitrogen is Low: apply urea or plant legumes.",
+        "il": "No nababa ti Nitrogen, usaren ti urea wenno agmula iti mga legumes."
+      },
+      "M": {
+        "en": "Nitrogen is Medium (adequate): keep adding compost; no extra nitrogen needed now.",
+        "il": "Umanay ti Nitrogen (Medium): ituloy laeng ti compost."
+      },
+      "H": {
+        "en": "Nitrogen is High: skip nitrogen fertilizer this season.",
+        "il": "Nangato ti Nitrogen (High): saan pay a nasken ti agnayon iti abono a nitrogen."
+      }
+    },
+    "P": {
+      "L": {
+        "en": "Phosphorus is Low: add bone meal or rock phosphate.",
+        "il": "No nababa ti Phosphorus, ikabil ti bone meal wenno rock phosphate."
+      },
+      "M": {
+        "en": "Phosphorus is Medium (adequate): keep adding compost.",
+        "il": "Umanay ti Phosphorus (Medium): ituloy laeng ti compost."
+      },
+      "H": {
+        "en": "Phosphorus is High: no phosphorus fertilizer needed this season.",
+        "il": "Nangato ti Phosphorus (High): saan pay a nasken ti agnayon iti abono a phosphorus."
+      }
+    },
+    "K": {
+      "L": {
+        "en": "Potassium is Low: use potash or wood ash.",
+        "il": "No nababa ti Potassium, usaren ti potash wenno wood ash."
+      },
+      "M": {
+        "en": "Potassium is Medium (adequate): keep adding compost.",
+        "il": "Umanay ti Potassium (Medium): ituloy laeng ti compost."
+      },
+      "H": {
+        "en": "Potassium is High: no potassium fertilizer needed this season.",
+        "il": "Nangato ti Potassium (High): saan pay a nasken ti agnayon iti abono a potassium."
+      }
+    }
+  },
+  "templates": {
+    "scan_header": {
+      "en": "Your scan: N={N}, P={P}, K={K}.",
+      "il": "Ti resulta ti scan-mo: N={N}, P={P}, K={K}."
+    },
+    "scan_footer": {
+      "en": "This is an estimate from a photo, not a lab test.",
+      "il": "Daytoy ket pattapatta laeng manipud iti ladawan, saan a lab test."
+    },
+    "no_scan": {
+      "en": "I don't have a soil reading yet. Take or upload a photo of your soil above first.",
+      "il": "Awan pay ti resulta ti daga. Mangala wenno mangi-upload ka pay iti ladawan ti dagam iti ngato."
+    },
+    "fallback": {
+      "en": "I didn't quite catch that. You can ask about **soil color**, **how to scan**, **NPK**, or **fertilizer**, or ask \"what is <word>\".",
+      "il": "Saan a naawatan ti damagmo. Agdamagka maipapan iti **maris ti daga**, **panag-scan**, **NPK**, wenno **abono**, wenno \"ania ti <sao>\"."
+    },
+    "glossary": {
+      "en": "**{term}**{gloss}{others}{definition}",
+      "il": "Ti **{term}** ket \"{en}\" iti English.{others}{definition}"
+    }
+  }
 }

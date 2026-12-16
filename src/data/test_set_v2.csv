@@ -1,0 +1,71 @@
+text,expected,lang,source
+good evening,greeting,en,author_v2
+hi there can you help me,greeting,en,author_v2
+Naimbag a rabii,greeting,il,author_v2
+Kumusta ka AgriBot?,greeting,il,author_v2
+thanks that helps a lot,goodbye,en,author_v2
+see you next time,goodbye,en,author_v2
+Agyamanak iti tulongmo,goodbye,il,author_v2
+Mapanakon agyamanak,goodbye,il,author_v2
+what is the accuracy for phosphorus,ai_accuracy,en,author_v2
+how often is the prediction right,ai_accuracy,en,author_v2
+Kasano ti kinapudno ti resulta?,ai_accuracy,il,author_v2
+Mapagtalkan kadi ti AI?,ai_accuracy,il,author_v2
+do I need sunlight when I take the photo,scanning_method,en,author_v2
+how close should the camera be to the soil,scanning_method,en,author_v2
+Masapul kadi ti puraw a papel?,scanning_method,il,author_v2
+Kasano ti umno a panag-scan ti daga?,scanning_method,il,author_v2
+why do plants need phosphorus,explain_npk,en,author_v2
+what is nitrogen good for,explain_npk,en,author_v2
+Ania ti naimbag nga ited ti potassium iti mula?,explain_npk,il,author_v2
+Apay a masapul ti nitrogen ti mula?,explain_npk,il,author_v2
+is black soil fertile,soil_color_dark,en,author_v2
+my soil looks almost black,soil_color_dark,en,author_v2
+Nalukmeg kadi ti nangisit a daga?,soil_color_dark,il,author_v2
+Nangisit unay ti daga iti talonmi,soil_color_dark,il,author_v2
+is red soil bad for vegetables,soil_color_red,en,author_v2
+the soil in our farm is orange,soil_color_red,en,author_v2
+Nasayaat kadi ti nalabaga a daga?,soil_color_red,il,author_v2
+Lumabaga ti daga iti bantay,soil_color_red,il,author_v2
+what can I use instead of chemical fertilizer,fertilizer_guidance,en,author_v2
+my potassium is low what should I apply,fertilizer_guidance,en,author_v2
+what fertilizer is good for potatoes,fertilizer_guidance,en,author_v2
+Ania ti ikabilko no nababa ti potassium?,fertilizer_guidance,il,author_v2
+Mabalin kadi ti takki ti manok kas abono?,fertilizer_guidance,il,author_v2
+Ania ti nasayaat nga abono para iti repolyo?,fertilizer_guidance,il,author_v2
+what does a score of 2 mean,npk_levels,en,author_v2
+is high nitrogen good or bad,npk_levels,en,author_v2
+Ania ti kaipapanan ti Medium?,npk_levels,il,author_v2
+Ania ti 0 iti resulta?,npk_levels,il,author_v2
+which models are inside the app,ai_process,en,author_v2
+how is the photo turned into a prediction,ai_process,en,author_v2
+Kasano nga ammo ti app ti NPK manipud iti ladawan?,ai_process,il,author_v2
+Ania dagiti model nga us-usaren yo?,ai_process,il,author_v2
+can you tell nutrients just from the colour,color_correlation,en,author_v2
+does red colour mean low nitrogen,color_correlation,en,author_v2
+Adda kadi pakainaigan ti maris ken ti NPK?,color_correlation,il,author_v2
+No nangisit ti daga adu kadi ti nitrogen?,color_correlation,il,author_v2
+do I still need a soil test from the lab,ai_limitations,en,author_v2
+can the app be wrong,ai_limitations,en,author_v2
+Masapul pay laeng kadi ti lab test?,ai_limitations,il,author_v2
+Mabalin kadi nga agbiddut ti AI?,ai_limitations,il,author_v2
+what does this result tell me,my_scan_result,en,author_v2
+is my soil healthy based on the scan,my_scan_result,en,author_v2
+Ania ti ibagbaga ti resulta ti scan ko?,my_scan_result,il,author_v2
+Kasano ti resulta ti dagak?,my_scan_result,il,author_v2
+what does my soil look like in the photo,describe_soil,en,author_v2
+describe the soil I uploaded,describe_soil,en,author_v2
+Ania ti maris ti daga a na-scan ko?,describe_soil,il,author_v2
+Ania ti makitam iti dagak?,describe_soil,il,author_v2
+what is bulong,glossary,en,author_v2
+meaning of repolyo,glossary,en,author_v2
+define compost,glossary,en,author_v2
+ania ti ramut,glossary,il,author_v2
+ania ti apog,glossary,il,author_v2
+ania ti dapo,glossary,il,author_v2
+who won the basketball game,none,en,author_v2
+what time is it,none,en,author_v2
+can you sing a song,none,en,author_v2
+Ania ti oras itan?,none,il,author_v2
+Siasino ti mayor ti Baguio?,none,il,author_v2
+Mano ti presio ti bagas?,none,il,author_v2
